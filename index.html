@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Study Corner</title>
+  <meta name="description" content="A one-page study site hosted in the cloud for an EdVyro project.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/main.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./">Study Corner</a>
+    <span class="tag">Hosted in the cloud</span>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Small habits, better study</h1>
+      <p>One page, served over HTTPS through a CDN. Use your own page instead if you like; keep the files small.</p>
+    </section>
+    <section class="tip" id="tip" aria-live="polite">
+      <h2>Tip of the day</h2>
+      <p id="tip-text">The daily tip arrives in Task 2, when this page calls your serverless function.</p>
+    </section>
+    <section class="how">
+      <h2>How this site is hosted</h2>
+      <ul>
+        <li><strong>Files are stored in:</strong> <span class="fill">the service that holds the files</span></li>
+        <li><strong>CDN and HTTPS:</strong> <span class="fill">the CDN that serves them and where the certificate comes from</span></li>
+        <li><strong>Region:</strong> <span class="fill">the region you chose, and why</span></li>
+        <li><strong>Cost so far:</strong> <span class="fill">what your billing page shows</span></li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <p>Built for an EdVyro cloud task. Updated <span id="year">2026</span>.</p>
+  </footer>
+</body>
+</html>
